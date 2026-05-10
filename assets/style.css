@@ -1,0 +1,70 @@
+body {
+    font-family: 'Tajawal', sans-serif; 
+    transition: background-color 0.3s, color 0.3s; 
+}
+
+/* --- تنسيقات الوضع الليلي (Dark Mode) --- */
+
+body.dark-mode {
+    background-color: #1a1a1a !important;
+    color: #f8f9fa !important;
+}
+
+body.dark-mode .card {
+    background-color: #2b2b2b !important;
+    color: #ffffff !important;
+    border: 1px solid #444;
+}
+
+body.dark-mode .bg-light {
+    background-color: #333 !important; /* لتغيير خلفية قسم معلومات الطلاب في الوضع الليلي */
+    color: white !important;
+}
+body.dark-mode li , h4 {
+    color: #333 !important; 
+}
+body.dark-mode .card p {
+    color: #fff !important; 
+}
+body.dark-mode .lead  {
+    color: #fff !important; 
+}
+body.dark-mode .form-control {
+    background-color: #2b2b2b;
+    border-color: #444;
+    color: white;
+}
+
+body.dark-mode .form-control:focus {
+    background-color: #333;
+    color: white;
+}
+
+body.dark-mode .card.bg-light {
+    background-color: #2b2b2b !important;
+    color: white !important;
+}
+/* --- تنسيقات زر الصعود للأعلى --- */
+#btn-back-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    display: none; /* يختفي الزر افتراضياً ويظهر عند التمرير */
+    z-index: 1050; /* لضمان ظهوره فوق جميع عناصر الصفحة والفوتر */
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+.section-student{
+    padding: 10px;
+}
+
+/* استخدام Flexbox لضمان اتساق الكروت في جميع أحجام الشاشات*/
+.card img {
+    height: 200px;
+    object-fit: cover; /* لضمان عدم تشوه صور الفعاليات مهما كان حجم الكرت */
+}
+
+footer {
+    border-top: 1px solid #444;
+}
